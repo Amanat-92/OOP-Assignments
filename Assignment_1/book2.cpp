@@ -6,7 +6,6 @@ class book
    int bookID;
    string book_name;
    float price;
-
    void input()
    {
     cout<<"Enter Book ID: ";
